@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+simple-icd-10-cm>=2.0
+neo4j>=5.0        # only needed for load_neo4j.py
+torch>=2.1        # only needed for the learned models (R-GCN, GraphSAGE-style, MF, order embeddings)

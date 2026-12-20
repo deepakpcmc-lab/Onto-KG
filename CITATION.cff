@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OntoKG-Med: code for ontology-aware knowledge graph embeddings of rare diagnosis codes on MIMIC-IV"
+type: software
+authors:
+  - family-names: Panneerselvam
+    given-names: Deepak
+    affiliation: "SRM Institute of Science and Technology, Kattankulathur, India"
+  - family-names: E
+    given-names: Sasikala
+    affiliation: "SRM Institute of Science and Technology, Kattankulathur, India"
+version: 1.0.0
+date-released: 2026-12-20   # TODO: set to the actual release date
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/ontokg-med"   # TODO: replace
