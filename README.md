@@ -1,7 +1,6 @@
 # OntoKG-Med
 
-Code for the paper **"OntoKG-Med: An Ontology-Aware Knowledge Graph Framework for Rare Clinical Concept
-Representation over MIMIC-IV"** (Panneerselvam and Sasikala E, SRM Institute of Science and Technology).
+Code for the paper **OntoKG-Med
 
 The code builds a MIMIC-IV knowledge graph (Admission -> Diagnosis) with and without an ICD hierarchy
 (Diagnosis -> ICD category -> ICD block -> chapter), and compares embedding methods for link prediction and
